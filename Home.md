@@ -1,7 +1,7 @@
-Welcome to the Professionalism wiki!
+# Welcome to the Professionalism wiki!
 
-# Minuets:
+## Minuets:
 
-## 21.11.18
+21.11.18
 
 
